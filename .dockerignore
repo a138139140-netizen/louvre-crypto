@@ -1,7 +1,6 @@
 .git
 .gitignore
-Dockerfile
 .dockerignore
+Dockerfile
 fly.toml
-nginx.conf
 README.md
