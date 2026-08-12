@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exchange — Louvre Crypto</title>
+<meta name="description" content="Buy and sell BTC, ETH, XRP and USDT in euros. Degressive commission from 5.5%. Real-time rate and fee simulator." />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c9a24b'/%3E%3Cstop offset='1' stop-color='%23f2dd97'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3' fill='none' stroke='%2305070e' stroke-width='2'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <svg class="logo" viewBox="0 0 32 32"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a24b"/><stop offset="1" stop-color="#f2dd97"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+      <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="exchange.html" class="active">Exchange</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="company.html">Company</a>
+      <a href="legal-compliance.html">Compliance</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch"><a href="../exchange.html">FR</a><a class="on">EN</a></div>
+      <a href="contact.html" class="btn btn-ghost">Support</a>
+      <a href="#" class="btn btn-primary">Get started</a>
+      <button class="burger" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">EUR ⇄ Crypto exchange</span>
+    <h1>Buy & sell in <span class="grad-text">seconds</span></h1>
+    <p class="lead">Simulate your operation: the rate and degressive commission are calculated live.</p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;gap:34px">
+
+      <div class="reveal">
+        <div class="swap" data-swap>
+          <div class="swap-head">
+            <h3>Place an order</h3>
+            <div class="swap-tabs">
+              <button data-tab="buy" class="active">Buy</button>
+              <button data-tab="sell">Sell</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>You pay</label>
+            <div class="field-row">
+              <input type="number" data-eur inputmode="decimal" min="0" placeholder="0.00" />
+              <span class="asset-select"><span class="coin-dot" style="background:#0a5">€</span> EUR</span>
+            </div>
+          </div>
+
+          <div class="swap-switch"><button data-switch aria-label="Swap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v16M7 20l-3-3M7 4l3 3M17 20V4M17 4l3 3M17 20l-3-3"/></svg>
+          </button></div>
+
+          <div class="field">
+            <label data-recv-label>You receive (estimated)</label>
+            <div class="field-row">
+              <input type="number" data-cry inputmode="decimal" min="0" placeholder="0.00" />
+              <span class="asset-select">
+                <span class="coin-dot" data-crydot style="background:#f7931a">₿</span>
+                <select data-cryselect aria-label="Choose crypto"></select>
+              </span>
+            </div>
+          </div>
+
+          <div class="swap-summary">
+            <div class="row"><span>Commission <span class="fee-pill" data-feepct>5.5 %</span></span><b data-sum-fee>—</b></div>
+            <div class="row"><span>Indicative rate</span><b data-sum-rate>—</b></div>
+            <div class="row"><span>Net converted amount</span><b data-sum-net>—</b></div>
+            <div class="row"><span>Total received</span><b data-sum-recv>—</b></div>
+          </div>
+
+          <a href="contact.html" class="btn btn-primary btn-block btn-lg">Open an account to confirm</a>
+          <p class="tiny center mt-1">Simulation — no payment is triggered. The firm rate is confirmed on the real order after KYC verification.</p>
+        </div>
+
+        <div class="notice eu mt-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
+          <span>Service available to residents of the European Economic Area only. Identity verification (KYC) is required before any exchange.</span>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="card">
+          <h3>Commission schedule</h3>
+          <p class="tiny mb-2">The higher the operation amount, the lower the commission.</p>
+          <table style="width:100%;border-collapse:collapse;font-size:.9rem">
+            <thead><tr>
+              <th style="text-align:left;padding:8px 6px;border-bottom:1px solid var(--stroke);color:var(--txt-mute)">Tier</th>
+              <th style="text-align:left;padding:8px 6px;border-bottom:1px solid var(--stroke);color:var(--txt-mute)">Amount</th>
+              <th style="text-align:right;padding:8px 6px;border-bottom:1px solid var(--stroke);color:var(--txt-mute)">Commission</th>
+            </tr></thead>
+            <tbody data-fee-table></tbody>
+          </table>
+        </div>
+
+        <div class="card mt-3">
+          <h3>Good to know</h3>
+          <ul style="list-style:disc;padding-left:20px;color:var(--txt-dim);font-size:.92rem;margin-top:10px">
+            <li style="margin-bottom:8px">Displayed rates are <b>indicative</b>; the firm rate is locked at the time of the order.</li>
+            <li style="margin-bottom:8px">Funding by SEPA transfer from an account in your name.</li>
+            <li style="margin-bottom:8px">No hidden fees: a single, transparent commission.</li>
+            <li>Crypto withdrawals to your verified personal wallet.</li>
+          </ul>
+        </div>
+
+        <div class="card mt-3">
+          <h3>Supported assets</h3>
+          <div class="pill-list mt-2">
+            <span>₿ BTC</span><span>Ξ ETH</span><span>✕ XRP</span><span>₮ USDT</span><span>€ EUR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="index.html">
+          <svg class="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+          <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+        </a>
+        <p>Crypto-asset exchange operated by <b data-cfg="legalEntity">MAROAUTO Sp. z o.o.</b>, registered in Poland.</p>
+        <div class="badge-reg">VASP / RDWW registration: <b data-cfg="vaspNumber">RDWW-1728</b></div>
+      </div>
+      <div><h4>Product</h4><a href="exchange.html">Exchange</a><a href="index.html#pricing">Pricing</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a></div>
+      <div><h4>Company</h4><a href="company.html">About</a><a href="legal-compliance.html">Compliance & AML</a><a href="contact.html">Contact</a></div>
+      <div><h4>Legal</h4><a href="legal-terms.html">Terms & Conditions</a><a href="legal-privacy.html">Privacy</a><a href="legal-cookies.html">Cookies</a><a href="legal-compliance.html">Legal & compliance</a></div>
+    </div>
+    <div class="legal-strip">
+      <span>© <span id="year">2025</span> <span data-cfg="legalEntity">MAROAUTO Sp. z o.o.</span> — KRS <span data-cfg="krs">0001127091</span> · NIP <span data-cfg="nip">8982311934</span></span>
+      <span>Reserved for EEA residents</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/main.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var tb = document.querySelector("[data-fee-table]");
+    var CFG = window.SITE_CONFIG || {};
+    if (!tb || !CFG.feeTiers) return;
+    var min = Math.min.apply(null, CFG.feeTiers.map(function (t) { return t.pct; }));
+    tb.innerHTML = CFG.feeTiers.map(function (t) {
+      var range = t.max === Infinity
+        ? "≥ €" + t.min.toLocaleString("en-US")
+        : "€" + t.min.toLocaleString("en-US") + " – €" + Math.round(t.max).toLocaleString("en-US");
+      return "<tr><td style='padding:8px 6px;border-bottom:1px solid var(--stroke)'>" + (t.labelEn || t.label) +
+        "</td><td style='padding:8px 6px;border-bottom:1px solid var(--stroke);color:var(--txt-dim)'>" + range +
+        "</td><td style='padding:8px 6px;border-bottom:1px solid var(--stroke);text-align:right;font-weight:700;color:" +
+        (t.pct === min ? "var(--brand-2)" : "var(--txt)") + "'>" + t.pct + " %</td></tr>";
+    }).join("");
+  });
+</script>
+</body>
+</html>

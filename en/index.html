@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Louvre Crypto — Buy & sell crypto in Europe</title>
+<meta name="description" content="Louvre Crypto: crypto exchange registered as a VASP in Poland. Buy and sell Bitcoin, Ethereum, XRP and USDT in euros. Degressive commission from 5.5%. Available to the European Economic Area only." />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c9a24b'/%3E%3Cstop offset='1' stop-color='%23f2dd97'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3' fill='none' stroke='%2305070e' stroke-width='2'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ============================ NAV ============================ -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Louvre Crypto home">
+      <svg class="logo" viewBox="0 0 32 32"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a24b"/><stop offset="1" stop-color="#f2dd97"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+      <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="exchange.html">Exchange</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="company.html">Company</a>
+      <a href="legal-compliance.html">Compliance</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch"><a href="../index.html">FR</a><a class="on">EN</a></div>
+      <a href="exchange.html" class="btn btn-ghost">Sign in</a>
+      <a href="exchange.html" class="btn btn-primary">Get started</a>
+      <button class="burger" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================ HERO =========================== -->
+<section class="hero">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">● VASP-registered · Poland · European Economic Area</span>
+        <h1>Crypto made <span class="grad-text">simple, fast and compliant</span> in Europe.</h1>
+        <p class="lead">Buy and sell your crypto with confidence, from within Europe.</p>
+
+        <div class="hero-badges">
+          <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg> Segregated funds & KYC/AML</span>
+          <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg> Instant execution</span>
+          <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg> Commission from 1.5%</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="exchange.html" class="btn btn-primary btn-lg">Buy crypto →</a>
+          <a href="index.html#how" class="btn btn-ghost btn-lg">How it works</a>
+        </div>
+
+        <div class="ticker" aria-label="Indicative prices">
+          <div class="ticker-track"></div>
+        </div>
+        <p class="tiny mt-1" data-live-status>Indicative prices, shown for information only. The firm rate is confirmed at the time of your order.</p>
+      </div>
+
+      <!-- Exchange widget -->
+      <div class="reveal">
+        <div class="swap" data-swap>
+          <div class="swap-head">
+            <h3>Quick exchange</h3>
+            <div class="swap-tabs">
+              <button data-tab="buy" class="active">Buy</button>
+              <button data-tab="sell">Sell</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>You pay</label>
+            <div class="field-row">
+              <input type="number" data-eur inputmode="decimal" min="0" placeholder="0.00" />
+              <span class="asset-select"><span class="coin-dot" style="background:#0a5">€</span> EUR</span>
+            </div>
+          </div>
+
+          <div class="swap-switch"><button data-switch aria-label="Swap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v16M7 20l-3-3M7 4l3 3M17 20V4M17 4l3 3M17 20l-3-3"/></svg>
+          </button></div>
+
+          <div class="field">
+            <label data-recv-label>You receive (estimated)</label>
+            <div class="field-row">
+              <input type="number" data-cry inputmode="decimal" min="0" placeholder="0.00" />
+              <span class="asset-select">
+                <span class="coin-dot" data-crydot style="background:#f7931a">₿</span>
+                <select data-cryselect aria-label="Choose crypto"></select>
+              </span>
+            </div>
+          </div>
+
+          <div class="swap-summary">
+            <div class="row"><span>Commission <span class="fee-pill" data-feepct>5.5 %</span></span><b data-sum-fee>—</b></div>
+            <div class="row"><span>Rate</span><b data-sum-rate>—</b></div>
+            <div class="row"><span>Net converted amount</span><b data-sum-net>—</b></div>
+          </div>
+
+          <a href="exchange.html" class="btn btn-primary btn-block btn-lg">Continue</a>
+          <p class="tiny center mt-1">Simulation — no payment is triggered on this page.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ STATS ========================== -->
+<section class="section-sm">
+  <div class="container">
+    <div class="stats">
+      <div class="card stat reveal"><div class="num">4</div><div class="lbl">Assets: BTC · ETH · XRP · USDT</div></div>
+      <div class="card stat reveal"><div class="num">30</div><div class="lbl">EEA countries covered</div></div>
+      <div class="card stat reveal"><div class="num">1.5%</div><div class="lbl">Minimum commission</div></div>
+      <div class="card stat reveal"><div class="num">24/7</div><div class="lbl">Platform access</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== FEATURES ========================= -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Louvre Crypto</span>
+      <h2>A platform <span class="grad-text">built for compliance</span></h2>
+      <p class="lead center" style="margin-inline:auto">We operate under a VASP registration in Poland and apply European anti-money-laundering standards.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg></div>
+        <h3>Bank-grade security</h3>
+        <p>Client-fund segregation, mostly cold storage, strong authentication and continuous transaction monitoring.</p>
+      </div>
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7L9 18l-5-5"/></svg></div>
+        <h3>Registered & transparent</h3>
+        <p>Company registered with the Polish court register (KRS) and listed in the virtual-currency activities register (RDWW).</p>
+      </div>
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
+        <h3>Fast & frictionless</h3>
+        <p>Real-time quotes, EUR ⇄ crypto conversion in seconds, rate confirmed before you validate.</p>
+      </div>
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3>Degressive pricing</h3>
+        <p>The more you trade, the lower your commission: from 5.5% down to 1.5% depending on the operation size.</p>
+      </div>
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Human support</h3>
+        <p>A compliance and support team reachable by email, in English and French, to assist you.</p>
+      </div>
+      <div class="card feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg></div>
+        <h3>100% European</h3>
+        <p>Service reserved for residents of the European Economic Area, in line with national frameworks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== PRICING ========================= -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Pricing</span>
+      <h2>A <span class="grad-text">degressive & transparent</span> commission</h2>
+      <p class="lead center" style="margin-inline:auto">The commission applies to the operation amount. No hidden fees: the firm rate is shown before every validation.</p>
+    </div>
+    <div class="tiers reveal" data-tiers></div>
+    <div class="notice mt-3 reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <span>Example: for a €6,000 purchase, the “Silver” commission of 3.5% amounts to €210. The balance (€5,790) is converted at the market rate confirmed when the order is placed.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= HOW IT WORKS ===================== -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Simple in 4 steps</span>
+      <h2>How it <span class="grad-text">works</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n"></div><h3>Create your account</h3><p>Sign up in minutes with your email — available to EEA residents only.</p></div>
+      <div class="step reveal"><div class="n"></div><h3>Verify your identity</h3><p>Compliant KYC process: ID document and proof, handled securely.</p></div>
+      <div class="step reveal"><div class="n"></div><h3>Fund in euros</h3><p>Top up your account by SEPA transfer from an account in your name.</p></div>
+      <div class="step reveal"><div class="n"></div><h3>Exchange</h3><p>Buy or sell BTC, ETH, XRP, USDT at the confirmed rate, in seconds.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= ASSETS ========================== -->
+<section class="section-sm">
+  <div class="container">
+    <div class="glass" style="padding:36px">
+      <div class="grid-2" style="align-items:center">
+        <div class="reveal">
+          <span class="eyebrow">Available assets</span>
+          <h2 class="mt-2">The major cryptos, <span class="grad-text">in euros</span></h2>
+          <p class="lead mt-2">We focus on liquid, well-known assets to offer you fair rates and reliable execution.</p>
+          <div class="pill-list mt-3">
+            <span>₿ Bitcoin (BTC)</span><span>Ξ Ethereum (ETH)</span><span>✕ XRP</span><span>₮ Tether (USDT)</span>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="grid-2">
+            <div class="card"><h3 style="color:#f7931a">₿ BTC</h3><p class="tiny">Bitcoin — the sector's reserve asset.</p></div>
+            <div class="card"><h3 style="color:#627eea">Ξ ETH</h3><p class="tiny">Ethereum — smart contracts & DeFi.</p></div>
+            <div class="card"><h3 style="color:#23b6c7">✕ XRP</h3><p class="tiny">XRP — fast cross-border payments.</p></div>
+            <div class="card"><h3 style="color:#26a17b">₮ USDT</h3><p class="tiny">Tether — a US-dollar-pegged stablecoin.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Frequently asked</span>
+      <h2>Good to <span class="grad-text">know</span></h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary>Is Louvre Crypto authorised to operate?</summary><p>Our company is registered with the Polish entrepreneurs' register (KRS 0001127091) and listed in the virtual-currency activities register (RDWW) kept by the Polish tax administration. We provide our services within the European Economic Area only.</p></details>
+      <details><summary>Which cryptocurrencies can I exchange?</summary><p>You can buy and sell Bitcoin (BTC), Ethereum (ETH), XRP and Tether (USDT), always in euros (EUR).</p></details>
+      <details><summary>How does the degressive commission work?</summary><p>The commission starts at 5.5% for small amounts and decreases by tiers down to 1.5% for the largest operations. The applicable rate is shown before every validation.</p></details>
+      <details><summary>Who can open an account?</summary><p>Any adult residing in a European Economic Area country, after identity verification (KYC) in line with anti-money-laundering regulations.</p></details>
+      <details><summary>Are my funds protected?</summary><p>Client funds are kept separate from the company's funds. Crypto-assets are mostly held in cold wallets and transactions are continuously monitored.</p></details>
+      <details><summary>Are crypto-assets risky?</summary><p>Yes. Crypto-assets are volatile and are not regulated like traditional financial instruments; they are not covered by any deposit guarantee scheme. Only invest what you can afford to lose.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA =========================== -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="eyebrow">Ready to start?</span>
+      <h2 class="mt-2">Your first exchange in <span class="grad-text">minutes</span></h2>
+      <p>Join Louvre Crypto and exchange your crypto in euros, transparently, anywhere in Europe.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a href="exchange.html" class="btn btn-primary btn-lg">Create an account</a>
+        <a href="contact.html" class="btn btn-ghost btn-lg">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== FOOTER ========================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="index.html">
+          <svg class="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+          <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+        </a>
+        <p>Crypto-asset exchange operated by <b data-cfg="legalEntity">MAROAUTO Sp. z o.o.</b>, registered in Poland. Services reserved for the European Economic Area.</p>
+        <div class="badge-reg">VASP / RDWW registration: <b data-cfg="vaspNumber">RDWW-1728</b></div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="exchange.html">Exchange</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#how">How it works</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="company.html">About</a>
+        <a href="legal-compliance.html">Compliance & AML</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="legal-terms.html">Terms & Conditions</a>
+        <a href="legal-privacy.html">Privacy</a>
+        <a href="legal-cookies.html">Cookies</a>
+        <a href="legal-compliance.html">Legal & compliance</a>
+      </div>
+    </div>
+
+    <div class="notice eu mt-4">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <span><b>Risk warning.</b> Crypto-assets are volatile and do not benefit from the protections applicable to regulated financial instruments, nor from any deposit guarantee scheme. The value of your investment can fluctuate significantly, including downward. This website does not constitute investment advice.</span>
+    </div>
+
+    <div class="legal-strip">
+      <span>© <span id="year">2025</span> <span data-cfg="legalEntity">MAROAUTO Sp. z o.o.</span> — KRS <span data-cfg="krs">0001127091</span> · NIP <span data-cfg="nip">8982311934</span> · <span data-cfg="postalCity">50-202 Wrocław</span>, Poland</span>
+      <span>Reserved for EEA residents</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========================== COOKIES ========================= -->
+<div class="cookie glass" id="cookie" role="dialog" aria-label="Cookie consent">
+  <p><b>We respect your privacy.</b> We use cookies that are essential to the site and, with your consent, audience-measurement cookies. See the <a href="legal-cookies.html" style="color:var(--brand-2);text-decoration:underline">cookie policy</a>.</p>
+  <div class="btns">
+    <button class="btn btn-ghost" data-cookie-reject>Decline</button>
+    <button class="btn btn-primary" data-cookie-accept>Accept all</button>
+  </div>
+</div>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

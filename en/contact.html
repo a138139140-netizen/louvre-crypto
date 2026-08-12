@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Louvre Crypto</title>
+<meta name="description" content="Contact the Louvre Crypto team: customer support, compliance, general enquiries. Company MAROAUTO Sp. z o.o., Wrocław, Poland." />
+<link rel="stylesheet" href="../assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c9a24b'/%3E%3Cstop offset='1' stop-color='%23f2dd97'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3' fill='none' stroke='%2305070e' stroke-width='2'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <svg class="logo" viewBox="0 0 32 32"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a24b"/><stop offset="1" stop-color="#f2dd97"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+      <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="exchange.html">Exchange</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="company.html">Company</a>
+      <a href="legal-compliance.html">Compliance</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch"><a href="../contact.html">FR</a><a class="on">EN</a></div>
+      <a href="exchange.html" class="btn btn-primary">Get started</a>
+      <button class="burger" aria-label="Menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Contact us</span>
+    <h1>Got a question? <span class="grad-text">Let's talk</span></h1>
+    <p class="lead">Support, compliance or general enquiry: our team replies, in English and French.</p>
+  </div>
+</section>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;gap:34px">
+
+      <div class="reveal">
+        <div class="card">
+          <div id="reg-notice" class="notice mb-2" style="border-color:var(--brand)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span><b>Account opening:</b> registrations are handled <b>only through this form</b>. Fill in your details below — our compliance team will contact you to complete identity verification (KYC).</span>
+          </div>
+          <h3 class="mb-2">Send a message</h3>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="row2">
+              <div class="fg">
+                <label for="fn">First name *</label>
+                <input id="fn" name="firstname" required autocomplete="given-name" />
+              </div>
+              <div class="fg">
+                <label for="ln">Last name *</label>
+                <input id="ln" name="lastname" required autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="fg">
+              <label for="em">Email *</label>
+              <input id="em" type="email" name="email" required autocomplete="email" placeholder="you@example.eu" />
+            </div>
+            <div class="fg">
+              <label for="ct">Country of residence *</label>
+              <select id="ct" name="country" required data-eea></select>
+            </div>
+            <div class="fg">
+              <label for="sub">Subject *</label>
+              <select id="sub" name="subject" required>
+                <option value="" disabled selected>Choose a subject</option>
+                <option>Registration / account opening</option>
+                <option>Support / account</option>
+                <option>Question about an exchange</option>
+                <option>Compliance / KYC</option>
+                <option>Business enquiry</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="msg">Message *</label>
+              <textarea id="msg" name="message" required placeholder="How can we help you?"></textarea>
+            </div>
+            <label class="check">
+              <input type="checkbox" name="consent" required />
+              <span>I agree that my data may be processed to answer my request, in accordance with the <a href="legal-privacy.html" style="color:var(--brand-2);text-decoration:underline">privacy policy</a>. *</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Send message</button>
+            <p class="form-note">Fields marked with * are required. Never share a password, PIN code or private key through this form.</p>
+          </form>
+
+          <div class="form-ok" id="contact-ok">
+            ✅ Thank you! Your message has been received. Our team will reply as soon as possible to the address provided.
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="contact-cards">
+          <div class="card c">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <div><b>General support</b><a data-cfg-mail="email" href="#" style="color:var(--brand-2)">support@louvre-crypto.com</a></div>
+          </div>
+          <div class="card c">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <div><b>Compliance & AML</b><a data-cfg-mail="amlEmail" href="#" style="color:var(--brand-2)">compliance@louvre-crypto.com</a></div>
+          </div>
+          <div class="card c">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L10 11a16 16 0 006 6l1.6-1.2a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg>
+            <div><b>Phone</b><span data-cfg="phone">+48 000 000 000</span></div>
+          </div>
+          <div class="card c">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div><b>Registered office</b><span><span data-cfg="legalEntity">MAROAUTO Sp. z o.o.</span><br/><span data-cfg="address">ul. Księcia Witolda 49/15</span><br/><span data-cfg="postalCity">50-202 Wrocław</span>, Poland</span></div>
+          </div>
+        </div>
+
+        <div class="notice eu mt-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          <span>Louvre Crypto will never ask for your password, 2FA codes or private keys. Beware of phishing attempts.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="brand" href="index.html">
+          <svg class="logo" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M16 6L26 25L6 25ZM16 6L16 25M10 19H22M12.7 13H19.3" fill="none" stroke="#05070e" stroke-width="2"/></svg>
+          <span><span data-cfg="brand">LOUVRE</span><small data-cfg="brandSuffix">CRYPTO</small></span>
+        </a>
+        <p>Crypto-asset exchange operated by <b data-cfg="legalEntity">MAROAUTO Sp. z o.o.</b>, registered in Poland.</p>
+        <div class="badge-reg">VASP / RDWW registration: <b data-cfg="vaspNumber">RDWW-1728</b></div>
+      </div>
+      <div><h4>Product</h4><a href="exchange.html">Exchange</a><a href="index.html#pricing">Pricing</a><a href="index.html#how">How it works</a><a href="index.html#faq">FAQ</a></div>
+      <div><h4>Company</h4><a href="company.html">About</a><a href="legal-compliance.html">Compliance & AML</a><a href="contact.html">Contact</a></div>
+      <div><h4>Legal</h4><a href="legal-terms.html">Terms & Conditions</a><a href="legal-privacy.html">Privacy</a><a href="legal-cookies.html">Cookies</a><a href="legal-compliance.html">Legal & compliance</a></div>
+    </div>
+    <div class="legal-strip">
+      <span>© <span id="year">2025</span> <span data-cfg="legalEntity">MAROAUTO Sp. z o.o.</span> — KRS <span data-cfg="krs">0001127091</span></span>
+      <span>Reserved for EEA residents</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

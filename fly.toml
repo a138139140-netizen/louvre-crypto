@@ -1,0 +1,19 @@
+# Fly.io — configuration de déploiement Louvre Crypto (site statique via nginx)
+# Déploiement :  fly launch --no-deploy   (1re fois, pour choisir le nom d'app + région)
+#           puis fly deploy
+app = "louvre-crypto"
+primary_region = "cdg"   # Paris
+
+[build]
+
+[http_service]
+  internal_port = 80
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
